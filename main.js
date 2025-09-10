@@ -1,1 +1,1 @@
-console.groupCollapsed("Hello, OlenaKochan!");
+console.groupCollapsed("Hello, world!");
